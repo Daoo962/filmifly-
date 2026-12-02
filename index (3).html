@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Primary SEO Title & Meta Description -->
+    <title>FilmyFly – Official Guide to Bollywood, South Hindi Dubbed, Hollywood &amp; Web Series</title>
+    <meta name="description" content="Welcome to FilmyFly (filmyfly.dev &amp; filmyfly.com). Explore the latest Bollywood releases like Ramayana: Rise of a Legend &amp; Drishyam: The Conclusion, South Indian Hindi dubbed hits like Jailer 2 &amp; Scene, Hollywood blockbusters like Godzilla Minus Zero, and trending web series. Avoid fake filmfly or filmyfily clones—find verified cast info, plot reviews, and official streaming guides here.">
+    <meta name="keywords" content="filmyfly, filmyfly.dev, filmyfly.com, filmfly, filmyfly.win, filmyfily, filmy4way, filmi4, filmyfly.xyz, filmyfly4u, filmy4wap com">
+    <meta name="robots" content="index, follow">
+
+    <!-- Tailwind CSS CDN for rapid responsive layout -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+                    },
+                    colors: {
+                        ice: {
+                            bg: '#e7f4f9',
+                            card: '#ffffff',
+                            border: '#d8e6ed',
+                            steel: '#2c6d91',
+                            steelDark: '#215572',
+                            alert: '#c53030',
+                            ink: '#1a202c',
+                            body: '#2d3748',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Core page styling matching the soft ice-blue portal aesthetic */
+        body {
+            background-color: #e7f4f9;
+            color: #2d3748;
+            font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            overflow-x: hidden;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Individual white content card per paragraph/bullet block */
+        .portal-card {
+            background-color: #ffffff;
+            border: 1px solid #d8e6ed;
+            border-radius: 6px;
+            padding: 13px 16px;
+            margin-bottom: 10px;
+            box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+            font-size: 13px;
+            line-height: 1.62;
+            color: #2d3748;
+        }
+
+        /* Section heading with colored vertical left bar */
+        .heading-bar {
+            border-left: 3px solid #2c6d91;
+            padding-left: 10px;
+            font-size: 14px;
+            font-weight: 700;
+            color: #1a202c;
+            line-height: 1.35;
+            margin-top: 22px;
+            margin-bottom: 11px;
+        }
+
+        .heading-bar-alert {
+            border-left: 3px solid #c53030;
+            padding-left: 10px;
+            font-size: 14px;
+            font-weight: 700;
+            color: #1a202c;
+            line-height: 1.35;
+            margin-top: 22px;
+            margin-bottom: 11px;
+        }
+
+        .category-subhead {
+            font-size: 13px;
+            font-weight: 700;
+            color: #1a202c;
+            margin-top: 13px;
+            margin-bottom: 7px;
+        }
+
+        /* Bullet list styling inside white cards */
+        .card-list {
+            list-style-type: disc;
+            padding-left: 18px;
+            margin: 0;
+        }
+
+        .card-list li {
+            margin-bottom: 7px;
+        }
+
+        .card-list li:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Smooth toast slide animation */
+        @keyframes toastPop {
+            0% { transform: translateY(12px); opacity: 0; }
+            100% { transform: translateY(0); opacity: 1; }
+        }
+        .toast-visible {
+            animation: toastPop 0.22s ease-out forwards;
+        }
+    </style>
+
+    <!-- JSON-LD Structured Data for Search Engines -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "FilmyFly",
+      "alternateName": ["FilmyFly.DEV", "filmyfly.dev", "filmyfly.com", "filmyfly.win"],
+      "url": "https://filmyfly.dev/",
+      "description": "Welcome to FilmyFly (filmyfly.dev & filmyfly.com). Explore the latest Bollywood releases like Ramayana: Rise of a Legend & Drishyam: The Conclusion, South Indian Hindi dubbed hits like Jailer 2 & Scene, Hollywood blockbusters like Godzilla Minus Zero, and trending web series."
+    }
+    </script>
+</head>
+<body class="antialiased">
+
+    <!-- Bottom-Left Fixed Vertical Floating Social Share Strip -->
+    <aside aria-label="Floating Share Bar" class="fixed left-0 bottom-8 z-40 flex flex-col rounded-r overflow-hidden shadow-md">
+        <!-- X / Twitter -->
+        <button type="button" onclick="shareOn('twitter')" title="Share on X" aria-label="Share on X"
+            class="w-7 h-7 sm:w-8 sm:h-8 bg-[#1e293b] hover:bg-[#0f172a] text-white flex items-center justify-center transition">
+            <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </button>
+        <!-- Facebook -->
+        <button type="button" onclick="shareOn('facebook')" title="Share on Facebook" aria-label="Share on Facebook"
+            class="w-7 h-7 sm:w-8 sm:h-8 bg-[#2563eb] hover:bg-[#1d4ed8] text-white flex items-center justify-center transition">
+            <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
+        </button>
+        <!-- Reddit -->
+        <button type="button" onclick="shareOn('reddit')" title="Share on Reddit" aria-label="Share on Reddit"
+            class="w-7 h-7 sm:w-8 sm:h-8 bg-[#ea580c] hover:bg-[#c2410c] text-white flex items-center justify-center transition">
+            <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10zm5.67-11.27a1.63 1.63 0 0 1 1.63 1.63c0 .63-.36 1.18-.89 1.45.03.22.05.45.05.68 0 2.47-2.87 4.47-6.41 4.47s-6.41-2-6.41-4.47c0-.23.02-.46.05-.68a1.63 1.63 0 0 1-.89-1.45 1.63 1.63 0 0 1 2.79-1.15c1.14-.79 2.68-1.29 4.39-1.35l.83-3.91a.37.37 0 0 1 .44-.29l2.77.59a1.15 1.15 0 1 1-.17.75l-2.4-.51-.73 3.45c1.67.07 3.17.57 4.29 1.34.29-.27.68-.44 1.11-.44zm-8.54 3.42a1.07 1.07 0 1 0 0-2.14 1.07 1.07 0 0 0 0 2.14zm5.74 0a1.07 1.07 0 1 0 0-2.14 1.07 1.07 0 0 0 0 2.14zm-5.22 2.47c.76.57 1.85.85 2.35.85s1.59-.28 2.35-.85a.37.37 0 0 0-.45-.59c-.62.47-1.44.7-1.9.7s-1.28-.23-1.9-.7a.37.37 0 0 0-.45.59z"/></svg>
+        </button>
+        <!-- Pinterest -->
+        <button type="button" onclick="shareOn('pinterest')" title="Share on Pinterest" aria-label="Share on Pinterest"
+            class="w-7 h-7 sm:w-8 sm:h-8 bg-[#dc2626] hover:bg-[#b91c1c] text-white flex items-center justify-center transition">
+            <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.237 2.636 7.855 6.356 9.312-.088-.791-.167-2.005.035-2.868.181-.78 1.172-4.97 1.172-4.97s-.299-.6-.299-1.486c0-1.39.806-2.428 1.81-2.428.852 0 1.264.64 1.264 1.408 0 .858-.546 2.14-.828 3.33-.236.995.5 1.807 1.48 1.807 1.778 0 3.144-1.874 3.144-4.58 0-2.393-1.72-4.068-4.176-4.068-2.845 0-4.516 2.135-4.516 4.34 0 .859.331 1.781.745 2.281a.3.3 0 0 1 .069.288l-.278 1.133c-.044.183-.145.223-.335.134-1.249-.581-2.03-2.407-2.03-3.874 0-3.154 2.292-6.052 6.608-6.052 3.469 0 6.165 2.473 6.165 5.776 0 3.447-2.173 6.22-5.19 6.22-1.013 0-1.965-.525-2.291-1.148l-.623 2.378c-.226.869-.835 1.958-1.244 2.621.937.29 1.931.446 2.962.446 5.523 0 10-4.477 10-10S17.523 2 12 2z"/></svg>
+        </button>
+        <!-- WhatsApp -->
+        <button type="button" onclick="shareOn('whatsapp')" title="Share on WhatsApp" aria-label="Share on WhatsApp"
+            class="w-7 h-7 sm:w-8 sm:h-8 bg-[#16a34a] hover:bg-[#15803d] text-white flex items-center justify-center transition">
+            <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.763.461 3.483 1.336 4.996L2 22l5.182-1.359a9.927 9.927 0 0 0 4.849 1.246h.004c5.516 0 9.969-4.453 9.969-9.969 0-2.664-1.037-5.169-2.922-7.054A9.914 9.914 0 0 0 12.031 2zm5.816 14.132c-.244.687-1.416 1.313-1.946 1.397-.521.084-1.166.12-1.878-.107a17.163 17.163 0 0 1-1.701-.628c-2.993-1.292-4.948-4.294-5.098-4.494-.15-.2-1.216-1.617-1.216-3.084 0-1.467.769-2.188 1.042-2.487.273-.299.596-.374.795-.374.199 0 .398.002.572.01.184.009.43-.07.673.513.244.583.831 2.028.904 2.176.073.148.122.321.023.519-.099.198-.149.321-.298.494-.149.173-.313.386-.447.519-.149.148-.304.309-.131.606.173.297.771 1.272 1.655 2.06 1.137 1.014 2.096 1.328 2.394 1.477.298.149.472.124.646-.074.174-.198.745-.868.944-1.166.199-.298.398-.248.671-.149.273.099 1.737.819 2.035.968.298.149.497.223.571.347.074.124.074.719-.17 1.406z"/></svg>
+        </button>
+    </aside>
+
+    <!-- Main Centered Portal Container -->
+    <div class="max-w-[820px] mx-auto px-4 pt-5 pb-8">
+
+        <!-- Top Centered Logo Block & Subtitle -->
+        <header class="text-center mb-4">
+            <a href="#top" id="top" class="inline-flex items-center justify-center gap-2 no-underline">
+                <!-- Inline SVG Red Star/Film Emblem -->
+                <svg class="w-7 h-7 flex-shrink-0" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <polygon points="18,1.5 22.8,11.5 33.8,13.1 25.8,20.9 27.7,31.9 18,26.7 8.3,31.9 10.2,20.9 2.2,13.1 13.2,11.5" fill="#d92626" stroke="#f59e0b" stroke-width="1.8"/>
+                    <circle cx="18" cy="18" r="5.2" fill="#fffbeb"/>
+                    <polygon points="16.7,15.5 20.6,18 16.7,20.5" fill="#b91c1c"/>
+                </svg>
+                <span class="text-xl sm:text-2xl font-extrabold tracking-tight text-[#1a202c]">
+                    <span class="text-[#c53030]">FilmyFly</span>.DEV
+                </span>
+            </a>
+            <p class="text-[12px] sm:text-[13px] font-bold text-[#1a202c] mt-1">
+                HD Movies &amp; Web Series World
+            </p>
+        </header>
+
+        <!-- Full-Width Steel-Blue Pill CTA Button -->
+        <div class="mb-3">
+            <a href="#browse-categories"
+                class="flex items-center justify-center gap-2 w-full bg-[#2c6d91] hover:bg-[#215572] text-white text-[12px] sm:text-[13px] font-bold py-2.5 px-5 rounded-full shadow-sm transition no-underline">
+                <span>View Full Site</span>
+                <span class="inline-flex items-center justify-center w-4 h-4 rounded-full bg-white text-[#2c6d91] text-[10px] font-black leading-none">&#10140;</span>
+            </a>
+        </div>
+
+        <!-- Horizontal Social Share Bar Inside White Rounded Card -->
+        <div class="bg-white border border-[#d8e6ed] rounded-[6px] px-3 py-2 shadow-[0_1px_2px_rgba(15,23,42,0.04)] flex flex-wrap items-center justify-between gap-2 mb-5">
+            <!-- Left Share Counter & Icon -->
+            <div class="flex items-center gap-2 pl-0.5">
+                <div class="leading-tight text-left">
+                    <span class="block text-[11px] font-extrabold text-[#1a202c]">1.4K <span class="font-normal text-gray-500">Shares</span></span>
+                    <span class="block text-[10px] text-gray-500 font-medium">Share to friends</span>
+                </div>
+                <svg class="w-4 h-4 text-gray-400 ml-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z"/>
+                </svg>
+            </div>
+
+            <!-- Right Colorful Share Buttons + Copy Link Button -->
+            <div class="flex flex-wrap items-center gap-1">
+                <!-- Telegram (Sky Blue) -->
+                <button type="button" onclick="shareOn('telegram')" class="bg-[#24A1DE] hover:opacity-90 text-white text-[10px] font-semibold px-2 py-1 rounded-[3px] inline-flex items-center gap-1 transition">
+                    <svg class="w-3 h-3 fill-current" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 0 0-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/></svg>
+                    <span>Telegram</span>
+                </button>
+                <!-- X (Dark Charcoal) -->
+                <button type="button" onclick="shareOn('twitter')" class="bg-[#1e293b] hover:opacity-90 text-white text-[10px] font-semibold px-2 py-1 rounded-[3px] inline-flex items-center gap-1 transition">
+                    <svg class="w-2.5 h-2.5 fill-current" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                    <span>Post</span>
+                </button>
+                <!-- Facebook (Royal Blue) -->
+                <button type="button" onclick="shareOn('facebook')" class="bg-[#2563eb] hover:opacity-90 text-white text-[10px] font-semibold px-2 py-1 rounded-[3px] inline-flex items-center gap-1 transition">
+                    <svg class="w-3 h-3 fill-current" viewBox="0 0 24 24"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
+                    <span>Share</span>
+                </button>
+                <!-- Reddit (Orange-Red) -->
+                <button type="button" onclick="shareOn('reddit')" class="bg-[#ea580c] hover:opacity-90 text-white text-[10px] font-semibold px-2 py-1 rounded-[3px] inline-flex items-center gap-1 transition">
+                    <svg class="w-3 h-3 fill-current" viewBox="0 0 24 24"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10zm5.67-11.27a1.63 1.63 0 0 1 1.63 1.63c0 .63-.36 1.18-.89 1.45.03.22.05.45.05.68 0 2.47-2.87 4.47-6.41 4.47s-6.41-2-6.41-4.47c0-.23.02-.46.05-.68a1.63 1.63 0 0 1-.89-1.45 1.63 1.63 0 0 1 2.79-1.15c1.14-.79 2.68-1.29 4.39-1.35l.83-3.91a.37.37 0 0 1 .44-.29l2.77.59a1.15 1.15 0 1 1-.17.75l-2.4-.51-.73 3.45c1.67.07 3.17.57 4.29 1.34.29-.27.68-.44 1.11-.44z"/></svg>
+                    <span>Share</span>
+                </button>
+                <!-- Pinterest (Crimson) -->
+                <button type="button" onclick="shareOn('pinterest')" class="bg-[#dc2626] hover:opacity-90 text-white text-[10px] font-semibold px-2 py-1 rounded-[3px] inline-flex items-center gap-1 transition">
+                    <svg class="w-3 h-3 fill-current" viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.237 2.636 7.855 6.356 9.312-.088-.791-.167-2.005.035-2.868.181-.78 1.172-4.97 1.172-4.97s-.299-.6-.299-1.486c0-1.39.806-2.428 1.81-2.428.852 0 1.264.64 1.264 1.408 0 .858-.546 2.14-.828 3.33-.236.995.5 1.807 1.48 1.807 1.778 0 3.144-1.874 3.144-4.58 0-2.393-1.72-4.068-4.176-4.068-2.845 0-4.516 2.135-4.516 4.34 0 .859.331 1.781.745 2.281a.3.3 0 0 1 .069.288l-.278 1.133c-.044.183-.145.223-.335.134-1.249-.581-2.03-2.407-2.03-3.874 0-3.154 2.292-6.052 6.608-6.052 3.469 0 6.165 2.473 6.165 5.776 0 3.447-2.173 6.22-5.19 6.22-1.013 0-1.965-.525-2.291-1.148l-.623 2.378c-.226.869-.835 1.958-1.244 2.621.937.29 1.931.446 2.962.446 5.523 0 10-4.477 10-10S17.523 2 12 2z"/></svg>
+                    <span>Pin</span>
+                </button>
+                <!-- WhatsApp (Green) -->
+                <button type="button" onclick="shareOn('whatsapp')" class="bg-[#16a34a] hover:opacity-90 text-white text-[10px] font-semibold px-2 py-1 rounded-[3px] inline-flex items-center gap-1 transition">
+                    <svg class="w-3 h-3 fill-current" viewBox="0 0 24 24"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.763.461 3.483 1.336 4.996L2 22l5.182-1.359a9.927 9.927 0 0 0 4.849 1.246h.004c5.516 0 9.969-4.453 9.969-9.969 0-2.664-1.037-5.169-2.922-7.054A9.914 9.914 0 0 0 12.031 2zm5.816 14.132c-.244.687-1.416 1.313-1.946 1.397-.521.084-1.166.12-1.878-.107a17.163 17.163 0 0 1-1.701-.628c-2.993-1.292-4.948-4.294-5.098-4.494-.15-.2-1.216-1.617-1.216-3.084 0-1.467.769-2.188 1.042-2.487.273-.299.596-.374.795-.374.199 0 .398.002.572.01.184.009.43-.07.673.513.244.583.831 2.028.904 2.176.073.148.122.321.023.519-.099.198-.149.321-.298.494-.149.173-.313.386-.447.519-.149.148-.304.309-.131.606.173.297.771 1.272 1.655 2.06 1.137 1.014 2.096 1.328 2.394 1.477.298.149.472.124.646-.074.174-.198.745-.868.944-1.166.199-.298.398-.248.671-.149.273.099 1.737.819 2.035.968.298.149.497.223.571.347.074.124.074.719-.17 1.406z"/></svg>
+                    <span>Share</span>
+                </button>
+                <!-- Copy Link Green Square Button -->
+                <button type="button" onclick="copyPageLink()" title="Copy Link" aria-label="Copy Link"
+                    class="bg-[#65a30d] hover:bg-[#4d7c0f] text-white text-[10px] font-semibold p-1.5 rounded-[3px] inline-flex items-center justify-center transition">
+                    <svg class="w-3 h-3 fill-none stroke-current" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1"/></svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Main Content Blocks -->
+        <main>
+
+            <!-- 1. Welcome to FilmyFly -->
+            <section>
+                <h2 class="heading-bar">Welcome to FilmyFly: Discover Where to Watch, Stream &amp; Explore Cinema</h2>
+                <div class="portal-card">
+                    Welcome to <strong>FilmyFly</strong>, your premier digital destination for comprehensive movie guides, official OTT release updates, verified cast and crew directories, spoiler-free plot synopses, and curated streaming recommendations. Whether you are searching for the latest theatrical Bollywood blockbusters, high-octane South Indian action films dubbed in Hindi, dual-audio Hollywood sci-fi spectacles, or binge-worthy global web series, <strong>FilmyFly</strong> brings every corner of modern cinema together in one clean, fast, and easy-to-navigate space.
+                </div>
+                <div class="portal-card">
+                    In an era where entertainment is scattered across dozens of streaming platforms—from Netflix, Amazon Prime Video, and JioHotstar to SonyLIV, ZEE5, and Apple TV+—finding out where a movie is legally streaming and which audio tracks are available can feel like a full-time job. <strong>FilmyFly</strong> eliminates the guesswork. Every title in our database is neatly indexed by industry, language, dubbing availability, genre, and official streaming partner so you can spend less time searching and more time watching.
+                </div>
+            </section>
+
+            <!-- 2. Official Domain Notice: Avoid Fake Clones -->
+            <section>
+                <h2 class="heading-bar-alert">Official Domain Notice: Avoid Fake Clones</h2>
+                <div class="portal-card">
+                    Because <strong>FilmyFly</strong> has become a trusted name for cinema enthusiasts, dozens of unauthorized mirror sites and lookalike domains appear across search engines every week. When searching for our official portal, users frequently encounter misspellings or third-party copies such as <strong>filmfly</strong>, <strong>filmyfily</strong>, <strong>filmyfly.xyz</strong>, <strong>filmyfly4u</strong>, as well as unrelated portals like <strong>filmy4way</strong>, <strong>filmi4</strong>, and <strong>filmy4wap com</strong>.
+                </div>
+                <div class="portal-card">
+                    To ensure a safe, fast, and authentic browsing experience, always verify that you are accessing our official network via <strong>filmyfly.dev</strong>, <strong>filmyfly.com</strong>, or <strong>filmyfly.win</strong>. Bookmark our verified domain directly in your browser so you never fall victim to deceptive pop-ups, broken links, or outdated information on copycat sites.
+                </div>
+            </section>
+
+            <!-- 3. Trending This Week on FilmyFly: Top Movies & Web Series -->
+            <section>
+                <h2 class="heading-bar">Trending This Week on FilmyFly: Top Movies &amp; Web Series</h2>
+                <div class="portal-card">
+                    Stay ahead of the conversation with our weekly spotlight on the most talked-about theatrical releases and digital premieres across India and around the world.
+                </div>
+                <div class="portal-card">
+                    <ul class="card-list">
+                        <li>
+                            <strong>Featured Spotlight 1: Jailer 2 (2026) – South Indian Hindi Dubbed Blockbuster:</strong> An uncompromising action thriller packed with stylized choreography, an electrifying background score, and powerhouse performances. Explore our full breakdown of the theatrical box office run, official OTT streaming date, and Hindi dubbing credits for <strong>Jailer 2</strong> exclusively on <strong>FilmyFly</strong>.
+                        </li>
+                    </ul>
+                </div>
+                <div class="portal-card">
+                    <ul class="card-list">
+                        <li>
+                            <strong>Featured Spotlight 2: Drishyam: The Conclusion (2026) – Bollywood Mystery Thriller:</strong> Set against an atmospheric backdrop of suspense and family loyalty, this edge-of-your-seat investigative drama keeps audiences guessing until the final frame. Read our spoiler-free review, cast interviews, and audience verdict for <strong>Drishyam: The Conclusion</strong>.
+                        </li>
+                    </ul>
+                </div>
+                <div class="portal-card">
+                    <ul class="card-list">
+                        <li>
+                            <strong>Featured Spotlight 3: Godzilla Minus Zero (2026) – Hollywood &amp; International Monster Epic:</strong> A visually breathtaking journey of survival and destruction featuring large-scale cinematography and gripping human drama. Check out official digital rental, subtitle options, and subscription availability in 4K Ultra HD for <strong>Godzilla Minus Zero</strong>.
+                        </li>
+                    </ul>
+                </div>
+                <div class="portal-card">
+                    <ul class="card-list">
+                        <li>
+                            <strong>Featured Spotlight 4: Campus Diaries Season 2 (2026) – All Episodes Guide:</strong> All episodes of the hit Hindi web series are now streaming. Dive into our episode-by-episode recap, character guide, and season finale analysis for <strong>Campus Diaries Season 2</strong>.
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- 4. Browse by Film Industry & Language Category -->
+            <section id="browse-categories">
+                <h2 class="heading-bar">Browse by Film Industry &amp; Language Category</h2>
+                <div class="portal-card">
+                    At <strong>FilmyFly</strong>, we organize cinema the way real movie lovers search for it. Instead of burying regional masterpieces or dubbed hits under generic labels, we give every major film industry its own dedicated hub.
+                </div>
+
+                <!-- 1. Bollywood Movies -->
+                <h3 class="category-subhead">1. Bollywood Movies (Hindi Cinema)</h3>
+                <div class="portal-card">
+                    <ul class="card-list">
+                        <li>
+                            From grand mythological spectacles like <strong>Ramayana: Rise of a Legend (2026)</strong> and <strong>Hanuman Ansh (2026)</strong> to gripping thrillers like <strong>Drishyam: The Conclusion (2026)</strong>, <strong>Udta Teer (2026)</strong>, and family entertainers like <strong>Parivarik ManuRanjan (2026)</strong>, our Bollywood catalog covers every major Hindi release.
+                        </li>
+                        <li>
+                            Each movie profile on <strong>filmyfly.com</strong> includes theatrical release dates, music album credits, critic consensus, and verified digital premiere schedules.
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- 2. South Indian Movies -->
+                <h3 class="category-subhead">2. South Indian Movies (Hindi Dubbed &amp; Original)</h3>
+                <div class="portal-card">
+                    <ul class="card-list">
+                        <li>
+                            South Indian cinema has redefined mass entertainment across the globe. Our dedicated South Indian section bridges language barriers by highlighting major Telugu, Tamil, Malayalam, and Kannada blockbusters—including <strong>Scene (2026)</strong>, <strong>O.M: Operation Mole (2026)</strong>, and <strong>Jailer 2 (2026)</strong>—alongside verified information on their official Hindi-dubbed releases, dubbing artist credits, and streaming links.
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- 3. Hollywood & International Cinema -->
+                <h3 class="category-subhead">3. Hollywood &amp; International Cinema (English &amp; Dual Audio)</h3>
+                <div class="portal-card">
+                    <ul class="card-list">
+                        <li>
+                            Experience the best of global storytelling without missing a word. Our Hollywood and international directory on <strong>filmyfly.dev</strong> spotlights major releases like <strong>Godzilla Minus Zero (2026)</strong>, making it effortless to find blockbuster action franchises, Oscar-winning dramas, and acclaimed global cinema available in English, Dual Audio (English + Hindi), or localized subtitles.
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- 4. Web Series & OTT Originals -->
+                <h3 class="category-subhead">4. Web Series &amp; OTT Originals</h3>
+                <div class="portal-card">
+                    <ul class="card-list">
+                        <li>
+                            Long-form storytelling is thriving on digital platforms. Explore curated guides for popular Hindi web series such as <strong>Campus Diaries Season 2 (2026)</strong> and <strong>VisionQuest Season 1 (2026)</strong>. We track season renewals, episode drop schedules, and multi-language audio availability across all major OTT networks.
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- 5. Regional Gems -->
+                <h3 class="category-subhead">5. Regional Gems (Punjabi, Marathi, Gujarati &amp; Bengali)</h3>
+                <div class="portal-card">
+                    <ul class="card-list">
+                        <li>
+                            Great cinema thrives in every language. Celebrate the vibrant storytelling of Punjabi comedy-dramas, thought-provoking Marathi cinema, and acclaimed Bengali and Gujarati films with dedicated release calendars and streaming directories.
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- 5. Latest Updates & Digital OTT Calendar -->
+            <section>
+                <h2 class="heading-bar">Latest Updates &amp; Digital OTT Calendar</h2>
+                <div class="portal-card">
+                    Our editorial team updates <strong>FilmyFly</strong> daily to ensure you never miss a theatrical debut, trailer drop, or surprise midnight OTT release.
+                </div>
+                <div class="portal-card">
+                    <ul class="card-list">
+                        <li><strong>Scene (2026) [South Indian Hindi Dubbed]</strong> – Official OTT Streaming Platform &amp; Release Time Confirmed</li>
+                        <li><strong>O.M: Operation Mole (2026) [South Indian Hindi Dubbed]</strong> – Full Cast List, Plot Synopsis &amp; Review</li>
+                        <li><strong>Ramayana: Rise of a Legend (2026) [Bollywood Movies]</strong> – Theatrical Box Office Report &amp; Digital Rights</li>
+                        <li><strong>Hanuman Ansh (2026) &amp; Udta Teer (2026) [Bollywood Movies]</strong> – Official Trailer, Release Date &amp; Streaming Partner</li>
+                        <li><strong>Parivarik ManuRanjan (2026) [Bollywood Movies]</strong> – Family Comedy-Drama Review &amp; OTT Update</li>
+                        <li><strong>VisionQuest Season 1 (2026) [Hindi Web Series]</strong> – All Episodes Guide, Cast &amp; Streaming Details</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- 6. Why Movie Fans Choose FilmyFly Over Other Portals -->
+            <section>
+                <h2 class="heading-bar">Why Movie Fans Choose FilmyFly Over Other Portals</h2>
+                <div class="portal-card">
+                    <ul class="card-list">
+                        <li>
+                            <strong>Accurate Dubbing &amp; Audio Track Verification:</strong> Nothing is more frustrating than clicking on a movie on random sites like <strong>filmy4way</strong> or <strong>filmi4</strong> only to discover the Hindi audio track hasn't been released yet. Every listing on <strong>FilmyFly</strong> clearly specifies whether a title is available in its original language only, with English subtitles, or with an <strong>official studio-produced Hindi dub</strong>.
+                        </li>
+                    </ul>
+                </div>
+                <div class="portal-card">
+                    <ul class="card-list">
+                        <li>
+                            <strong>Clean, Fast &amp; Mobile-First Experience:</strong> We built <strong>filmyfly.win</strong> and <strong>filmyfly.dev</strong> with speed and clarity in mind. Whether you are browsing on a desktop monitor or checking showtimes on a mobile network, our lightweight pages load instantaneously without cluttered pop-ups or confusing redirects. Every movie page puts the essentials front and center: <strong>Genre, Runtime, Release Year, Starcast, Director, Plot Summary, and Official Streaming Platform</strong>.
+                        </li>
+                    </ul>
+                </div>
+                <div class="portal-card">
+                    <ul class="card-list">
+                        <li>
+                            <strong>Spoiler-Free Reviews &amp; Honest Ratings:</strong> Before you invest two and a half hours into a film or ten hours into a new series, get a clear, honest assessment. Our reviews break down performances, direction, pacing, cinematography, and audio quality without ruining major plot twists—helping you decide whether a title deserves a theatrical ticket, a weekend binge, or a skip.
+                        </li>
+                    </ul>
+                </div>
+                <div class="portal-card">
+                    <ul class="card-list">
+                        <li>
+                            <strong>100% Safe, Legal &amp; Verified Streaming Links:</strong> Unlike unverified third-party directories such as <strong>filmy4wap com</strong>, <strong>FilmyFly</strong> is committed to supporting filmmakers, writers, technicians, and artists by connecting audiences exclusively with official, authorized broadcasters and streaming services. You can browse with complete peace of mind knowing every recommendation leads to safe, high-definition, legal viewing options.
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- 7. Frequently Asked Questions (FAQ) -->
+            <section>
+                <h2 class="heading-bar">Frequently Asked Questions (FAQ)</h2>
+                <div class="portal-card">
+                    <ul class="card-list">
+                        <li>
+                            <strong>What are the official domains for FilmyFly?</strong> Our official entertainment portal operates through <strong>filmyfly.dev</strong>, <strong>filmyfly.com</strong>, and <strong>filmyfly.win</strong>. If you accidentally search for <strong>filmfly</strong>, <strong>filmyfily</strong>, <strong>filmyfly.xyz</strong>, or <strong>filmyfly4u</strong>, always double-check your browser's address bar to make sure you are on our verified platform.
+                        </li>
+                    </ul>
+                </div>
+                <div class="portal-card">
+                    <ul class="card-list">
+                        <li>
+                            <strong>How often is FilmyFly updated with new movies and web series?</strong> Our catalog is updated daily. Theatrical releases like <strong>Ramayana: Rise of a Legend (2026)</strong> and <strong>Jailer 2 (2026)</strong> are indexed weeks in advance with trailers and cast announcements, while OTT premieres and newly added Hindi-dubbed versions are updated within hours of their official digital launch.
+                        </li>
+                    </ul>
+                </div>
+                <div class="portal-card">
+                    <ul class="card-list">
+                        <li>
+                            <strong>How can I check if a South Indian or Hollywood movie is available in Hindi?</strong> Every movie title on our homepage and category pages features clear language tags (such as <code>[South Indian Hindi Dubbed Movies]</code> or <code>[Dual Audio: Hindi + English]</code>). Inside each post, our <strong>Quick Info Box</strong> lists all confirmed audio tracks and subtitle options available on official streaming platforms.
+                        </li>
+                    </ul>
+                </div>
+                <div class="portal-card">
+                    <ul class="card-list">
+                        <li>
+                            <strong>Does FilmyFly host or stream movies directly?</strong> No. <strong>FilmyFly</strong> is an informational entertainment portal, review platform, and streaming directory. We provide comprehensive metadata, plot synopses, editorial reviews, and direct guides pointing you to the official OTT platforms where each movie or series is legally licensed to stream or rent.
+                        </li>
+                    </ul>
+                </div>
+                <div class="portal-card">
+                    <ul class="card-list">
+                        <li>
+                            <strong>How can I request a movie review or OTT release update?</strong> Have a specific regional film, classic movie, or upcoming web series you want featured on <strong>FilmyFly</strong>? Reach out through our <strong>Contact / Request a Title</strong> page, and our editorial team will prioritize adding its full profile and streaming status.
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- 8. Stay Connected with the World of Cinema -->
+            <section>
+                <h2 class="heading-bar">Stay Connected with the World of Cinema</h2>
+                <div class="portal-card">
+                    Bookmark <strong>FilmyFly</strong> (<strong>filmyfly.dev</strong> / <strong>filmyfly.com</strong> / <strong>filmyfly.win</strong>) today and make us your daily stop for everything happening in Bollywood, South Indian cinema, Hollywood, and the global OTT universe. Dive into our categories above, explore what is trending this week, and discover your next favorite watch.
+                </div>
+            </section>
+
+        </main>
+
+        <!-- Centered Copyright Footer -->
+        <footer class="pt-4 pb-2 text-center">
+            <p class="text-[11px] font-semibold text-gray-600">
+                Copyright &copy; FilmyFly.DEV 2026 &ndash; All Rights Reserved.
+            </p>
+        </footer>
+
+    </div>
+
+    <!-- Lightweight Toast Notification (No alert() used) -->
+    <div id="toastBox" role="status" aria-live="polite"
+        class="fixed bottom-5 right-5 z-50 hidden items-center gap-2 bg-[#1a202c] text-white text-[11px] font-semibold px-3.5 py-2 rounded-[6px] shadow-lg border border-slate-700">
+        <span class="w-2 h-2 rounded-full bg-[#65a30d]"></span>
+        <span id="toastText">Link copied to clipboard!</span>
+    </div>
+
+    <!-- Self-Contained Vanilla JavaScript for Share & Copy Link Actions -->
+    <script>
+        (function () {
+            function showToast(message) {
+                var box = document.getElementById('toastBox');
+                var text = document.getElementById('toastText');
+                if (!box || !text) return;
+                text.textContent = message;
+                box.classList.remove('hidden');
+                box.classList.add('flex', 'toast-visible');
+                clearTimeout(window.__filmyToastTimer);
+                window.__filmyToastTimer = setTimeout(function () {
+                    box.classList.add('hidden');
+                    box.classList.remove('flex', 'toast-visible');
+                }, 2800);
+            }
+
+            window.copyPageLink = function () {
+                var pageUrl = window.location.href && window.location.href.startsWith('http')
+                    ? window.location.href
+                    : 'https://filmyfly.dev/';
+                var helper = document.createElement('textarea');
+                helper.value = pageUrl;
+                helper.setAttribute('readonly', '');
+                helper.style.position = 'absolute';
+                helper.style.left = '-9999px';
+                document.body.appendChild(helper);
+                helper.select();
+                try {
+                    document.execCommand('copy');
+                    showToast('Copied link: ' + pageUrl);
+                } catch (err) {
+                    showToast('FilmyFly official link: https://filmyfly.dev/');
+                }
+                document.body.removeChild(helper);
+            };
+
+            window.shareOn = function (network) {
+                var rawUrl = window.location.href && window.location.href.startsWith('http')
+                    ? window.location.href
+                    : 'https://filmyfly.dev/';
+                var url = encodeURIComponent(rawUrl);
+                var title = encodeURIComponent('FilmyFly – Official Guide to Bollywood, South Hindi Dubbed, Hollywood & Web Series');
+                var target = '';
+
+                switch (network) {
+                    case 'telegram':
+                        target = 'https://t.me/share/url?url=' + url + '&text=' + title;
+                        break;
+                    case 'twitter':
+                        target = 'https://twitter.com/intent/tweet?url=' + url + '&text=' + title;
+                        break;
+                    case 'facebook':
+                        target = 'https://www.facebook.com/sharer/sharer.php?u=' + url;
+                        break;
+                    case 'reddit':
+                        target = 'https://www.reddit.com/submit?url=' + url + '&title=' + title;
+                        break;
+                    case 'pinterest':
+                        target = 'https://pinterest.com/pin/create/button/?url=' + url + '&description=' + title;
+                        break;
+                    case 'whatsapp':
+                        target = 'https://api.whatsapp.com/send?text=' + title + '%20' + url;
+                        break;
+                    default:
+                        window.copyPageLink();
+                        return;
+                }
+
+                try {
+                    var popup = window.open(target, '_blank', 'noopener,noreferrer,width=600,height=520');
+                    if (!popup) {
+                        showToast('Share URL ready: ' + rawUrl);
+                    }
+                } catch (e) {
+                    showToast('Share URL ready: ' + rawUrl);
+                }
+            };
+        })();
+    </script>
+</body>
+</html>
